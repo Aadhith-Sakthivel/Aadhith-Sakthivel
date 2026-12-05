@@ -1,9 +1,12 @@
-- 👋 Hi, I’m @Aadhith-Sakthivel.
-- 👀 I’m interested in tech stuffs.
-- 🌱 I’m currently working as data engineer in an reputed organization.
-- 📫 How to reach me - aadhith.ad@gmail.com.
+# Hi, I'm Aadhith 👋
 
-<!---
-Aadhith-Sakthivel/Aadhith-Sakthivel is a ✨ special ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-You can click the Preview link to take a look at your changes.
---->
+Data Engineer with ~4 years building and modernizing data platforms.
+Currently leading the migration of 1,000+ legacy ETL jobs from IBM DataStage and Mainframe to a Databricks Lakehouse.
+
+**Stack:** Databricks (Delta Live Tables, Asset Bundles, Medallion Architecture) · Apache Spark · Apache Airflow · AWS · Python · SQL
+
+### Featured
+- **[effort-tracker](https://github.com/Aadhith-Sakthivel/effort-tracker)**: team effort, timesheet and support tracker built as a Databricks App on Lakebase (Postgres). React + FastAPI, CI with GitHub Actions.
+- **[data-engineer-interview-workbook](https://github.com/Aadhith-Sakthivel/data-engineer-interview-workbook)**: interview prep for data engineers.
+
+📫 [LinkedIn](https://www.linkedin.com/in/aadhith-sakthivel) · aadhith.ad@gmail.com
