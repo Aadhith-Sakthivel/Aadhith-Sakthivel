@@ -2,6 +2,7 @@
 
 Data Engineer with ~4 years building and modernizing data platforms.
 Currently leading the migration of 1,000+ legacy ETL jobs from IBM DataStage and Mainframe to a Databricks Lakehouse.
+Based in Bangalore, India and open to relocation.
 
 **Stack:** Databricks (Delta Live Tables, Asset Bundles, Medallion Architecture) · Apache Spark · Apache Airflow · AWS · Python · SQL
 
