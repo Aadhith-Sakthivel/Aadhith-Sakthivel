@@ -10,4 +10,4 @@ Based in Bangalore, India and open to relocation.
 - **[effort-tracker](https://github.com/Aadhith-Sakthivel/effort-tracker)**: team effort, timesheet and support tracker built as a Databricks App on Lakebase (Postgres). React + FastAPI, CI with GitHub Actions.
 - **[data-engineer-interview-workbook](https://github.com/Aadhith-Sakthivel/data-engineer-interview-workbook)**: interview prep for data engineers.
 
-📫 [LinkedIn](https://www.linkedin.com/in/aadhith-sakthivel) · aadhith.ad@gmail.com
+📫 [LinkedIn](https://www.linkedin.com/in/aadhith-sakthivel) · sakthivel.aadhith@gmail.com
